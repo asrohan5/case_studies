@@ -1,11 +1,11 @@
 # CASE STUDY
 ## How I work on the case:
-i. Firstly, I'll read the opening statement. And write down the clarifying questions that I would ask.
-ii. I shall read the fact sheet and see which questions are answered, and what questions I missed asking.
-iii. I'll proceed with choosing and writing the framework that I feel applies. I would apply MECE (Mutually Exclusive Collectively Exhaustive) for covering all the branches. Then write two sentences why this framework fits better than alternatives
-iv. I'll use the data provided for working out the numbers, and 1-2 sentences at intermediate calculation explaining what that number means
-v. Recommend - Stating the answer and 3 reasons why, 2 risks
-vi. There are follow-up questions which i would answer. I would answer it and state reasons. 
+i. Firstly, I'll read the opening statement. And write down the clarifying questions that I would ask.\
+ii. I shall read the fact sheet and see which questions are answered, and what questions I missed asking.\
+iii. I'll proceed with choosing and writing the framework that I feel applies. I would apply MECE (Mutually Exclusive Collectively Exhaustive) for covering all the branches. Then write two sentences why this framework fits better than alternatives\
+iv. I'll use the data provided for working out the numbers, and 1-2 sentences at intermediate calculation explaining what that number means\
+v. Recommend - Stating the answer and 3 reasons why, 2 risks\
+vi. There are follow-up questions which i would answer. I would answer it and state reasons. \
 
 # CASE 1 - RESPIRA CO
 
@@ -41,9 +41,9 @@ Entry mode. A local partner is willing to take any one of the three markets unde
 |Branded competitors	|3	|4	|2|
 
 ## Follow-up questions
-A. Market research now says the peak share in Germany will be 3 percent, not 6 percent. Does your recommendation hold? How low can the share go before it changes?
-B. Japan's national screening program is expected to raise the diagnosed rate from 25 percent to 40 percent within five years. Does this change your answer for Japan, and under which entry mode?
-C. The CEO insists on Brazil because she wants a presence in Latin America. What would have to be true for Brazil to be a sensible choice?
+A. Market research now says the peak share in Germany will be 3 percent, not 6 percent. Does your recommendation hold? How low can the share go before it changes?\
+B. Japan's national screening program is expected to raise the diagnosed rate from 25 percent to 40 percent within five years. Does this change your answer for Japan, and under which entry mode?\
+C. The CEO insists on Brazil because she wants a presence in Latin America. What would have to be true for Brazil to be a sensible choice?\
 
 
 
