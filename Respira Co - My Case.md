@@ -46,6 +46,33 @@ I would first state the hypothesis:
 " My initial hypothesis is that Germany is the best market, because it has the strongest patient pool at a reasonable price and the earliest reimbursement, but I need to test it against the budget and payback rule"
 
 # 3 - Analysis:
+## Peak Patients on the drug:
+|Step	|Germany	|Japan	|Brazil|
+|COPD patients	|3,000,000	|5,000,000	|7,000,000|
+|x Diagnosed share	|60%	|25%	|30%|
+|= Diagnosed patients	|1,800,000	|1,250,000	|2,100,000|
+|x Drug-treated share	|70%	|60%	|40%|
+|= Treated patients	|1,260,000	|750,000	|840,000|
+|x Accessible share	|100%	|100%	|25%|
+|= Accessible patients	|1,260,000	|750,000	|210,000|
+|x Peak share	|6%	|6%	|9%|
+|= Peak patients on drug	|75,600	|45,000	|18,900|
+
+
+## Peak Revenue and Peak Contribution
+
+|Step	|Germany	|Japan	|Brazil|
+|Peak patients on drug	|75,600	|45,000	|18,900|
+|x Net price (USD per year)	|900	|1,500	|400|
+|= Peak revenue (USD M)	|68.04	|67.50	|7.56|
+|x Contribution margin	|70%	|70%	|70%|
+|= Peak contribution (USD M)	|47.63	|47.25	|5.29|
+
+
+Here, Germany and Japan have almost the same peak revenue. Japan has fewer patients but a higher price. So revenue does  not separate the two markets. What separates them is the investment, the timing and the budget, and that is the main insight of the case. Brazil's peak revenue is about one ninth of the other two.\\
+
+
+
 
 
 
